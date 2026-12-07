@@ -4,6 +4,12 @@
 요약 통계만 ChatGPT 또는 Gemini에 전달하여 해석과 보고서를 만듭니다.
 API 키가 없는 **시연 모드**는 Python 통계로 기본 보고서를 만들며 AI 결과와 구분합니다.
 
+[전체 프로젝트](https://github.com/Sondabin23)
+
+| 주요 기능 | 기술 스택 |
+| :-- | :-- |
+| 지역별 인구 CSV 검증·시각화, AI 해석과 보고서 생성 | Python · Streamlit · OpenAI · Gemini |
+
 ## 1. 프로젝트 구조
 
 ```text
